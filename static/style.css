@@ -1,0 +1,26 @@
+/* Style de la mini-application (TP slide 48) */
+body { font-family: Arial, sans-serif; background: #f4f4f4; }
+
+/* Cadre central */
+.box { max-width: 800px; margin: 40px auto; padding: 20px; background: white; border: 1px solid #ddd; }
+
+/* Tableau (TP slide 48) */
+table { width: 100%; border-collapse: collapse; }
+th { background: #0d83bd; color: white; padding: 10px; }
+td { border: 1px solid #ddd; padding: 10px; }
+
+/* Ligne de résumé */
+.resume { display: flex; justify-content: space-between; background: #eee; padding: 10px; }
+
+/* Champs des formulaires */
+label { display: block; margin-top: 12px; }
+input { width: 100%; padding: 8px; box-sizing: border-box; }
+
+/* Boutons */
+.actions { display: flex; justify-content: flex-end; gap: 10px; margin-top: 20px; }
+.btn { padding: 10px 15px; color: white; border: none; text-decoration: none; font-weight: bold; cursor: pointer; }
+.vert { background: #00b400; }
+.noir { background: black; }
+.rouge { background: red; }
+.or { background: #b8860b; }
+.gris { background: #777; }
