@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<!-- Ajouter (TP slide 32) -->
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Ajouter</title>
+    <!-- Feuille de style (TP slide 2) -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="box">
+        <!-- Formulaire envoyé en POST (TP slide 32) -->
+        <form action="/addPerson" method="POST">
+            <label for="form_nom">Nom:</label>
+            <input type="text" name="valNom" id="form_nom" maxlength="20" required>
+            <label for="form_prenom">Prénom:</label>
+            <input type="text" name="valPrenom" id="form_prenom" maxlength="20" required>
+            <label for="form_points">Points:</label>
+            <input type="number" name="valPoints" id="form_points" step="any" required>
+            <div class="actions">
+                <!-- Annuler : retour à l'accueil (TP slide 49) -->
+                <a class="btn gris" href="/">Annuler</a>
+                <button class="btn vert" type="submit">Ajouter</button>
+            </div>
+        </form>
+    </div>
+</body>
+</html>

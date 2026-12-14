@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<!-- Gestion des personnes (TP slide 48) -->
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Gestion des personnes</title>
+    <!-- Feuille de style (TP slide 2) -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="box">
+        <!-- Tableau des personnes (TP slides 45 et 48) -->
+        <table>
+            <tr><th>N°</th><th>Nom</th><th>Prénom</th><th>Points</th></tr>
+            <!-- Une ligne par personne de la base -->
+            {% for p in data %}
+            <tr>
+                <td>{{ p[0] }}</td>
+                <td>{{ p[1] }}</td>
+                <td>{{ p[2] }}</td>
+                <td>{{ '%g' % (p[3] or 0) }}</td>
+            </tr>
+            {% endfor %}
+        </table>
+        <!-- Nombre de lignes et total des points (TP slide 48) -->
+        <div class="resume">
+            <span>{{ data|length }} ligne(s)</span>
+            <span>Total point(s)= {{ '%g' % total }}</span>
+        </div>
+        <!-- Boutons de navigation (TP slide 49) -->
+        <div class="actions">
+            <a class="btn or" href="/dataJson">Console Tableau</a>
+            <a class="btn rouge" href="/formDelete">Supprimer</a>
+            <a class="btn noir" href="/formUpdate">Modifier</a>
+            <a class="btn vert" href="/formAdd">Ajouter</a>
+        </div>
+    </div>
+</body>
+</html>

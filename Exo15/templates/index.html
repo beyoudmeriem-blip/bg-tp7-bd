@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<!-- Affichage des personnes (cours slides 104-105) -->
+<html>
+<head><meta charset="UTF-8"></head>
+<body>
+    <h1>Result:</h1>
+    <table border=1>
+    {% for p in data %}
+        <tr>
+            <td>{{ p[0] }}</td>
+            <td>{{ p[1] }}</td>
+            <td>{{ p[2] }}</td>
+            <td>{{ p[3] }}</td>
+        </tr>
+    {% endfor %}
+    </table>
+</body>
+</html>

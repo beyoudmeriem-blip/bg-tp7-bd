@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<!-- Supprimer (TP slide 40) -->
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Supprimer</title>
+    <!-- Feuille de style (TP slide 2) -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="box">
+        <!-- Formulaire envoyé en POST (TP slide 40) -->
+        <form action="/deletePerson" method="POST">
+            <label for="form_id">id:</label>
+            <input type="number" name="valId" id="form_id" required>
+            <div class="actions">
+                <!-- Annuler : retour à l'accueil (TP slide 49) -->
+                <a class="btn gris" href="/">Annuler</a>
+                <button class="btn rouge" type="submit">Supprimer</button>
+            </div>
+        </form>
+    </div>
+</body>
+</html>
